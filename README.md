@@ -195,7 +195,16 @@ Mobile game developed using Flutter and Dart for Android devices.
 </table>
 
 
+---
 
+## Open-source contributions
+
+### Rivyn log intelligence platform
+
+- Merged contributor to [rivyn-labs/Rivyn](https://github.com/rivyn-labs/Rivyn)
+- [PR #203](https://github.com/rivyn-labs/Rivyn/pull/203): fixed stale upload selection after an unsupported file drop, including regression coverage
+- [PR #205](https://github.com/rivyn-labs/Rivyn/pull/205): corrected upload-preview line counting for LF, CRLF, CR-only, and unterminated final lines
+- Both changes were reviewed, approved, and merged into `main`
 
 ---
 
