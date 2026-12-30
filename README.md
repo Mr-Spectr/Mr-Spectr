@@ -1,305 +1,64 @@
+<h1 align="center">Abhay Rawat</h1>
+<p align="center"><strong>Software engineering · Data pipelines · Applied machine learning</strong></p>
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&text=Abhay%20Rawat&fontAlign=50&fontSize=60&animation=fadeIn&fontColor=ffffff"/>
+  <a href="https://mr-spectr.github.io/my-portfolio/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/abhay-rawat-790b24288/">LinkedIn</a> ·
+  <a href="mailto:workwithabhay3006@gmail.com">Email</a> ·
+  <a href="https://github.com/Mr-Spectr?tab=repositories">Repositories</a>
 </p>
 
-<h3 align="center">
-💻 Software Engineer • 📊 Data Science • 🤖 Agentic AI • ☁️ Cloud Engineering
-</h3>
+I build Python tools that turn scattered records into searchable data. At Rivyn, I work on the details that make log analysis reliable, from how the upload preview counts lines to how a report presents errors.
 
-<p align="center">
-🎓 B.Tech (Information Science) @ NMIT Bengaluru <br>
-🎓 BS Data Science & Applications @ IIT Madras
-</p>
+## Selected projects
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=26&pause=1000&center=true&vCenter=true&width=1000&lines=Software+Engineer;Software+Developer;Data+Science+Student;Machine+Learning+Explorer;Agentic+AI+Developer;Cloud+Computing+Engineering;Building+the+Future+🚀"/>
-</p>
+### [Multi-source search pipeline](https://github.com/Mr-Spectr/Multi-Source-Data-Intelligence-Search-Pipeline)
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=Mr-Spectr&label=Profile+Views&color=blueviolet&style=for-the-badge"/>
-</p>
+I built a single search API for web pages, REST responses, PDFs, CSVs and JSON files. The pipeline normalizes records and removes duplicates before indexing them, so users can search across sources in one query.
 
+`Python` `FastAPI` `Docker` · [Implementation and CI · `2e10545`](https://github.com/Mr-Spectr/Multi-Source-Data-Intelligence-Search-Pipeline/commit/2e105450f63bac539d112a7a4aef986c7c592540)
 
-# 🚀 About Me
+### [Heavy equipment price prediction](https://github.com/Mr-Spectr/heavy-equipment-selling-price-prediction)
 
-<img align="right" width="320" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif"/>
+I used auction history, machine specifications and usage data to estimate resale prices. My model ranked **441st out of 2,593** on Kaggle’s public leaderboard, with a root mean squared logarithmic error of **0.19450**.
 
-### 👨‍💻 Who Am I?
+`Python` `LightGBM` · [Modeling notebook · `7b1a34b`](https://github.com/Mr-Spectr/heavy-equipment-selling-price-prediction/commit/7b1a34b926f24651a4b24ce1de20a7b3c47bf1b7)
 
-- 🎓 NMIT Bengaluru + IIT Madras
-- 🤖 Building AI Agents & LLM Applications
-- 📊 Machine Learning Enthusiast
-- ☁️ Exploring AWS & Google Cloud
-- 💻 Active DSA & LeetCode Learner
-- 🚀 Passionate about AI, Space & Technology
+### [Enterprise Knowledge Agent](https://github.com/Mr-Spectr/Enterprise-Knowledge-Agent-AgenticAI-)
 
-<br clear="right"/>
+My academic pilot explores how students and faculty can ask questions about Moodle records in plain language. The design checks the caller’s role before retrieving evidence for an answer about grades, attendance or courses.
 
----
+`Retrieval-augmented generation` `Role-based access control`
 
-# 🛠️ Tech Stack
+## Engineering contributions
 
-### 💻 Languages
+### Rivyn · Log analysis
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,java,javascript" />
-</p>
+**2 merged pull requests** &nbsp;·&nbsp; **2 bug reports** &nbsp;·&nbsp; **Regression tests for both fixes**
 
-### 🤖 AI / ML
+| Merged change | What I changed | Commit |
+| :--- | :--- | :--- |
+| PR #203 | Cleared the previous file selection after an unsupported drop so users wouldn’t accidentally upload the wrong file. | `189f098` |
+| PR #205 | Fixed preview counts for LF, CRLF and CR line endings, including files with no final newline. | `d8584eb` |
 
-<p align="center">
+**Bugs I reproduced and reported**
 
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
+- **#243 · False alarms in log summaries.** I traced hardware error and process crash warnings back to routine Linux startup messages marked `INFO`.
+- **#244 · PDF readability.** I reproduced faint severity labels in exported reports when the browser omitted background colors during printing.
 
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
+Rivyn references are listed by number because the repository is currently unavailable to public visitors.
 
-<img src="https://img.shields.io/badge/ScikitLearn-F7931E?style=for-the-badge&logo=scikitlearn"/>
+[Browse my public commits](https://github.com/search?q=author%3AMr-Spectr&type=commits) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3AMr-Spectr) · [Issues I opened](https://github.com/issues?q=is%3Aissue+author%3AMr-Spectr)
 
-<img src="https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge"/>
+## More projects
 
-<img src="https://img.shields.io/badge/LightGBM-017A5B?style=for-the-badge"/>
+- [REST API to CSV](https://github.com/Mr-Spectr/etl-rest-pipeline) — Flatten nested JSON with pandas and test malformed responses with pytest.
+- [MACRA](https://github.com/Mr-Spectr/MACRA) — Explore Indian equity portfolios by investment amount, time horizon and risk preference in Streamlit.
+- [FlutChat](https://github.com/Mr-Spectr/FlutChat) — Android chat application built with Flutter and Firebase.
+- [GameMania](https://github.com/Mr-Spectr/GameMania) — Mobile game built with Flutter and Dart.
 
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Agentic_AI-purple?style=for-the-badge"/>
+## Education & credentials
 
-<img src="https://img.shields.io/badge/Generative_AI-blue?style=for-the-badge"/>
+**NMIT Bengaluru** · B.Tech in Information Science  
+**IIT Madras** · BS in Data Science and Applications
 
-<img src="https://img.shields.io/badge/RAG-green?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Machine_Learning-orange?style=for-the-badge"/>
-
-
-</p>
-
-### ☁️ Cloud & DevOps
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=aws,gcp,docker,git,github,linux,bash" />
-</p>
-
-### 🗄️ Databases
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite" />
-</p>
-
----
-
-# 📈 GitHub Stats
-
-<p align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Mr-Spectr&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Mr-Spectr&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mr-Spectr&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-
-
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mr-Spectr&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mr-Spectr&theme=tokyonight"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Mr-Spectr&theme=tokyonight"/>
-
-</p>
-
-
-
-
-
-
-
-
-
-# 🚀 Featured Projects
-
-
-
-<table>
-<tr>
-<td width="50%">
-
-### 🤖 Enterprise Knowledge Agent
-
-<img src="https://img.shields.io/badge/Agentic_AI-purple?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-blue?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMs-green?style=for-the-badge"/>
-
-AI-powered enterprise knowledge retrieval and search platform using intelligent agents and modern AI workflows.
-
-🔗 Repository:
-[Enterprise Knowledge Agent](https://github.com/Mr-Spectr/Enterprise-Knowledge-Agent-AgenticAI-)
-
-</td>
-
-<td width="50%">
-
-### 📊 MACRA
-
-<img src="https://img.shields.io/badge/Python-blue?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Analytics-orange?style=for-the-badge"/>
-
-Market Credibility Risk Analysis platform for evaluating financial and market indicators.
-
-🔗 Repository:
-[MACRA](https://github.com/Mr-Spectr/MACRA)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 💬 FlutChat
-
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter"/>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase"/>
-
-Flutter-based Android chat application with Firebase backend integration.
-
-🔗 Repository:
-[FlutChat](https://github.com/Mr-Spectr/FlutChat)
-
-</td>
-
-<td width="50%">
-
-### 🎮 GameMania
-
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter"/>
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart"/>
-
-Mobile game developed using Flutter and Dart for Android devices.
-
-🔗 Repository:
-[GameMania](https://github.com/Mr-Spectr/GameMania)
-
-</td>
-</tr>
-</table>
-
-
----
-
-## Open-source contributions
-
-### Rivyn log intelligence platform
-
-- Merged contributor to [rivyn-labs/Rivyn](https://github.com/rivyn-labs/Rivyn)
-- [PR #203](https://github.com/rivyn-labs/Rivyn/pull/203): fixed stale upload selection after an unsupported file drop, including regression coverage
-- [PR #205](https://github.com/rivyn-labs/Rivyn/pull/205): corrected upload-preview line counting for LF, CRLF, CR-only, and unterminated final lines
-- Both changes were reviewed, approved, and merged into `main`
-
----
-
-# 🏆 Certifications & Achievements
-
-<p align="center">
-
-☁️ Google Cloud Computing Foundations
-
-☁️ Google Cloud Engineering Certificate
-
-☁️ AWS Cloud Computing and Architecture Engineer Foundations
-
-🧠 Algorithmic Thinking (Rice University)
-
-📊 IIT Madras BS Degree in Data Science
-
-🚀 NMIT Hacks Participant
-
-💻 Active LeetCode Problem Solver
-
-</p>
-
----
-
-# 🎯 Current Focus
-
-```text
-🤖 Agentic AI
-🧠 Generative AI
-📊 Machine Learning
-☁️ Cloud Engineering
-⚙️ Automation with n8n
-💻 Data Structures & Algorithms
-```
-
----
-
-# 📫 Connect With Me
-
-<p align="center">
-
-<a href="mailto:workwithabhay3006@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/abhay-rawat-790b24288/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://www.credly.com/users/abhay-rawat.d65578c3/badges/credly">
-<img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white"/>
-</a>
-
-<a href="https://www.skills.google/public_profiles/08f5ad17-6599-4ca1-8942-eaf7a7f974c8">
-<img src="https://img.shields.io/badge/Google%20SkillBoost-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Mr-Spectr">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-Visit- https://mr-spectr.github.io/my-portfolio/
-
-
-
-## 🐍 Contribution Snake
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/Mr-Spectr/Mr-Spectr/output/github-contribution-grid-snake-dark.svg"/>
-</p>
-
-
----
-
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
-</p>
-
-<h3 align="center">
-🚀 Building Today For Tomorrow
-</h3>
-
-
----
-
-## Open-source contributions
-
-### Rivyn log intelligence platform
-
-- Merged contributor to [rivyn-labs/Rivyn](https://github.com/rivyn-labs/Rivyn)
-- [PR #203](https://github.com/rivyn-labs/Rivyn/pull/203): fixed stale upload selection after an unsupported file drop, including regression coverage
-- [PR #205](https://github.com/rivyn-labs/Rivyn/pull/205): corrected upload-preview line counting for LF, CRLF, CR-only, and unterminated final lines
-- Both changes were reviewed, approved, and merged into `main`
+[Credly badges](https://www.credly.com/users/abhay-rawat.d65578c3/badges/credly) · [Google Skills profile](https://www.skills.google/public_profiles/08f5ad17-6599-4ca1-8942-eaf7a7f974c8)
