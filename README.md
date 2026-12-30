@@ -1,5 +1,5 @@
-<h1 align="center">Abhay Rawat</h1>
-<p align="center"><strong>Software engineering · Data pipelines · Applied machine learning</strong></p>
+[![Abhay Rawat — Software engineering, data and AI](./pipeline.svg)](https://mr-spectr.github.io/my-portfolio/)
+
 <p align="center">
   <a href="https://mr-spectr.github.io/my-portfolio/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/abhay-rawat-790b24288/">LinkedIn</a> ·
@@ -7,7 +7,9 @@
   <a href="https://github.com/Mr-Spectr?tab=repositories">Repositories</a>
 </p>
 
-I build Python tools that turn scattered records into searchable data. At Rivyn, I work on the details that make log analysis reliable, from how the upload preview counts lines to how a report presents errors.
+I build Python tools that turn scattered records into searchable data. At Rivyn, I test how log analysis tools handle real files, from the first upload to the final PDF.
+
+![Rivyn contributions — 2 merged pull requests and 2 bugs reported. Kaggle public leaderboard — 441st of 2,593.](./highlights.svg)
 
 ## Selected projects
 
@@ -31,9 +33,7 @@ My academic pilot explores how students and faculty can ask questions about Mood
 
 ## Engineering contributions
 
-### Rivyn · Log analysis
-
-**2 merged pull requests** &nbsp;·&nbsp; **2 bug reports** &nbsp;·&nbsp; **Regression tests for both fixes**
+### Rivyn · Log analysis and testing
 
 | Merged change | What I changed | Commit |
 | :--- | :--- | :--- |
