@@ -1,15 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="148" viewBox="0 0 1080 148" role="img" aria-labelledby="title">
-<title id="title">Rivyn: 2 merged pull requests and 2 bug reports. Kaggle: 441st of 2,593.</title>
+<title id="title">Public GitHub activity and Kaggle rank</title>
 <style>@media (prefers-reduced-motion:no-preference){.arc{animation:draw 2s ease-out both}}@keyframes draw{from{stroke-dashoffset:176}to{stroke-dashoffset:0}}</style>
 <rect width="1080" height="148" rx="18" fill="#0e1c30"/>
-<path d="M360 32v84m332 0V32" stroke="#304461"/>
+<path d="M260 32v84m270 0V32m240 0v84" stroke="#304461"/>
 <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-<g stroke="#60efd6"><circle cx="55" cy="53" r="6"/><circle cx="55" cy="95" r="6"/><circle cx="89" cy="95" r="6"/><path d="M55 59v30m0-27q0 15 17 15t17 12"/></g>
-<g stroke="#81baff" transform="translate(427 74)"><rect x="-15" y="-18" width="30" height="39" rx="15"/><path d="M-10-16l-5-8m25 8 5-8M-14-7h28M0-6v26M-15 1h-10m40 0h10M-15-9l-8-6m38 6 8-6M-14 11l-9 7m37-7 9 7"/></g>
-<circle cx="760" cy="74" r="28" stroke="#364463" stroke-width="7"/>
+<g stroke="#60efd6"><circle cx="48" cy="74" r="13"/><path d="M21 74h14m26 0h14"/></g>
+<g stroke="#81baff" transform="translate(236 0)"><circle cx="55" cy="53" r="6"/><circle cx="55" cy="95" r="6"/><circle cx="89" cy="95" r="6"/><path d="M55 59v30m0-27q0 15 17 15t17 12"/></g>
+<g stroke="#ffb47c" transform="translate(580 74)"><rect x="-15" y="-18" width="30" height="39" rx="15"/><path d="M-10-16l-5-8m25 8 5-8M-14-7h28M0-6v26M-15 1h-10m40 0h10M-15-9l-8-6m38 6 8-6M-14 11l-9 7m37-7 9 7"/></g>
+<g transform="translate(57 0)"><circle cx="760" cy="74" r="28" stroke="#364463" stroke-width="7"/>
 <circle class="arc" cx="760" cy="74" r="28" stroke="#b6a2ff" stroke-width="7" stroke-dasharray="146 30" transform="rotate(-90 760 74)"/>
-<path d="M748 81l10-10 6 6 9-10m-8 0h8v8" stroke="#b6a2ff" stroke-width="3"/>
+<path d="M748 81l10-10 6 6 9-10m-8 0h8v8" stroke="#b6a2ff" stroke-width="3"/></g>
 </g>
 <g font-family="Arial,Helvetica,sans-serif" fill="white" font-size="38" font-weight="bold">
-<text x="124" y="71">2</text><text x="479" y="71">2</text><text x="814" y="71">441 / 2,593</text>
-<g fill="#c0d4ec" font-size="23" font-weight="normal"><text x="124" y="106">Merged PRs</text><text x="479" y="106">Bugs reported</text><text x="814" y="106">Kaggle rank</text></g></g></svg>
+<text id="commits" x="92" y="71">331</text>
+<text id="prs" x="347" y="71">2</text>
+<text id="issues" x="628" y="71">0</text>
+<text x="867" y="71" font-size="32">441 / 2,593</text>
+<g fill="#c0d4ec" font-size="22" font-weight="normal">
+<text x="92" y="106">Commits</text>
+<text x="347" y="106">PRs opened</text>
+<text x="628" y="106">Issues filed</text>
+<text x="867" y="106">Kaggle rank</text>
+</g></g></svg>

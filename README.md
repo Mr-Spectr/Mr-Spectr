@@ -9,7 +9,9 @@
 
 I build Python tools that turn scattered records into searchable data. At Rivyn, I test how log analysis tools handle real files, from the first upload to the final PDF.
 
-![Rivyn contributions — 2 merged pull requests and 2 bugs reported. Kaggle public leaderboard — 441st of 2,593.](./highlights.svg)
+**Public GitHub activity** · [Updates every 15 minutes](https://github.com/Mr-Spectr/Mr-Spectr/actions/workflows/activity.yml)
+
+![Public commits, pull requests opened, issues filed and Kaggle rank](./highlights.svg)
 
 ## Selected projects
 

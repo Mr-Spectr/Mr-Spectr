@@ -1,0 +1,31 @@
+name: Update public activity
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: [highlights.svg]
+
+permissions:
+  contents: write
+
+concurrency: profile-activity
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 .github/activity.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Publish changed counters
+        run: |
+          git diff --quiet -- highlights.svg && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public GitHub activity' -- highlights.svg
+          git push origin HEAD:main
